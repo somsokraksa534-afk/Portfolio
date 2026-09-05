@@ -5,9 +5,20 @@ import { ArrowUpRight, Github, Globe, CodeSlash } from "react-bootstrap-icons";
 
 import EcommerceImg from "../assets/webimage/ecommerce.png";
 import MovieImg from "../assets/webimage/movie.png";
+import Job from "../assets/webimage/JOB.png";
 import PhoneImg from "../assets/webimage/phone.png";
 
 const projects = [
+  {
+    title: "ETEC Find Job Website",
+    category: "React + Laravel Project",
+    image: Job,
+    description:
+      "A modern job finding platform with responsive design, job browsing, application management, and clean user experience.",
+    github: "https://github.com/somsokraksa534-afk/ETEC_JOB",
+    demo: "https://github.com/somsokraksa534-afk/ETEC_JOB",
+    tech: ["React", "Tailwind CSS", "Laravel", "Responsive", "JWT Authentication"],
+  },
   {
     title: "Ecommerce Website",
     category: "React Project",
